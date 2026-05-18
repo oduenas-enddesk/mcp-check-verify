@@ -1,0 +1,50 @@
+{
+  "change_id": "df3a273e-445e-4028-b620-d20dacddecd1",
+  "undo_change_id": "2a1f4750-d3e7-4be5-a5e6-4591139eb619",
+  "tool": "qb_update",
+  "kind": "update",
+  "entity": "Customer",
+  "entity_id": "63",
+  "status": "undone",
+  "strategy": "sparse_revert",
+  "details": "Reverted fields [PrimaryPhone, Notes] on Customer/63 to their pre-change values.",
+  "result": {
+    "Customer": {
+      "Taxable": true,
+      "BillAddr": {
+        "Id": "114",
+        "Line1": "1 Snapshot Way",
+        "City": "Mountain View",
+        "CountrySubDivisionCode": "CA",
+        "PostalCode": "94043"
+      },
+      "Notes": "Created by qb_create on 2026-05-16 — mcp-check-changes verification (will be sparse-updated, then undone).",
+      "Job": false,
+      "BillWithParent": false,
+      "Balance": 0,
+      "BalanceWithJobs": 0,
+      "CurrencyRef": { "value": "USD", "name": "United States Dollar" },
+      "PreferredDeliveryMethod": "Print",
+      "IsProject": false,
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "63",
+      "SyncToken": "2",
+      "MetaData": {
+        "CreateTime": "2026-05-16T09:41:57-07:00",
+        "LastUpdatedTime": "2026-05-16T09:43:49-07:00"
+      },
+      "GivenName": "Snap",
+      "FamilyName": "Shot",
+      "FullyQualifiedName": "MCP-Changes Customer 20260516",
+      "CompanyName": "MCP-Changes Co.",
+      "DisplayName": "MCP-Changes Customer 20260516",
+      "PrintOnCheckName": "MCP-Changes Co.",
+      "Active": true,
+      "PrimaryPhone": { "FreeFormNumber": "(555) 010-1111" },
+      "PrimaryEmailAddr": { "Address": "mcp-changes@example.com" },
+      "DefaultTaxCodeRef": { "value": "2" }
+    },
+    "time": "2026-05-16T09:43:49.088-07:00"
+  }
+}

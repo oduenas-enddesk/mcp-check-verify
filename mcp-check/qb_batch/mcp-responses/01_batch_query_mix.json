@@ -1,0 +1,50 @@
+{
+  "BatchItemResponse": [
+    {
+      "QueryResponse": {
+        "Customer": [
+          {
+            "Balance": 0,
+            "sparse": true,
+            "Id": "62",
+            "DisplayName": "MCP Check Customer 20260510",
+            "PrimaryPhone": { "FreeFormNumber": "(555) 010-9999" }
+          }
+        ],
+        "startPosition": 1,
+        "maxResults": 1
+      },
+      "bId": "q-customer-62"
+    },
+    {
+      "QueryResponse": {
+        "Account": [
+          { "Name": "Accounts Payable (A/P)", "CurrentBalance": -1564.17, "sparse": true, "Id": "33" }
+        ],
+        "startPosition": 1,
+        "maxResults": 1
+      },
+      "bId": "q-account-33"
+    },
+    {
+      "QueryResponse": {
+        "Bill": [
+          {
+            "Balance": 755,
+            "sparse": true,
+            "Id": "44",
+            "SyncToken": "0",
+            "Line": [],
+            "VendorRef": { "value": "36", "name": "Diego's Road Warrior Bodyshop" },
+            "TotalAmt": 755
+          }
+        ],
+        "startPosition": 1,
+        "maxResults": 1,
+        "totalCount": 1
+      },
+      "bId": "q-bill-44"
+    }
+  ],
+  "time": "2026-05-10T21:02:28.538-07:00"
+}

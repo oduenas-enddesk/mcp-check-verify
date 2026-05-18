@@ -1,0 +1,12 @@
+{
+  "change_id": "17074097-1fe9-4edc-84b1-fb1e291c150b",
+  "undo_change_id": null,
+  "tool": "qb_batch",
+  "kind": "create",
+  "entity": "Vendor",
+  "entity_id": "64",
+  "status": "manual_required",
+  "strategy": "manual",
+  "details": "Cannot reverse qb_create for Vendor/64 through this MCP. Vendor (master record, no hard-delete and no verified update path). You need to remediate this in the QuickBooks Online web UI.",
+  "result": null
+}

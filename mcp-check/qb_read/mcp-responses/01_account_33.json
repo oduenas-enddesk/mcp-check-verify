@@ -1,0 +1,27 @@
+{
+  "Account": {
+    "Name": "Accounts Payable (A/P)",
+    "SubAccount": false,
+    "Description": "Description added during update on 2026-05-06T20:34:14",
+    "FullyQualifiedName": "Accounts Payable (A/P)",
+    "Active": true,
+    "Classification": "Liability",
+    "AccountType": "Accounts Payable",
+    "AccountSubType": "AccountsPayable",
+    "CurrentBalance": -1564.17,
+    "CurrentBalanceWithSubAccounts": -1564.17,
+    "CurrencyRef": {
+      "value": "USD",
+      "name": "United States Dollar"
+    },
+    "domain": "QBO",
+    "sparse": false,
+    "Id": "33",
+    "SyncToken": "1",
+    "MetaData": {
+      "CreateTime": "2026-02-21T10:12:02-08:00",
+      "LastUpdatedTime": "2026-05-06T20:24:26-07:00"
+    }
+  },
+  "time": "2026-05-10T20:06:42.608-07:00"
+}

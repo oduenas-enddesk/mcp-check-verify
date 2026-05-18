@@ -1,0 +1,11 @@
+{
+  "TimeActivity": {
+    "domain": "QBO",
+    "status": "Deleted",
+    "sparse": false,
+    "Id": "1073741827"
+  },
+  "time": "2026-05-16T09:44:39.075-07:00",
+  "__change_id": "f256b39c-7e6e-49e4-92e8-5763c61e74ed",
+  "__undo_hint": "Call qb_undo with change_id=\"f256b39c-7e6e-49e4-92e8-5763c61e74ed\" (and confirm=true) to reverse this change."
+}

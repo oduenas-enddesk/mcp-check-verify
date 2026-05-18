@@ -1,0 +1,39 @@
+{
+  "Customer": {
+    "Taxable": true,
+    "BillAddr": {
+      "Id": "113",
+      "Line1": "1 Verification Way",
+      "City": "Mountain View",
+      "CountrySubDivisionCode": "CA",
+      "PostalCode": "94043"
+    },
+    "Notes": "UPDATED via qb_update on 2026-05-10 — sparse update test.",
+    "Job": false,
+    "BillWithParent": false,
+    "Balance": 0,
+    "BalanceWithJobs": 0,
+    "CurrencyRef": { "value": "USD", "name": "United States Dollar" },
+    "PreferredDeliveryMethod": "Print",
+    "IsProject": false,
+    "domain": "QBO",
+    "sparse": false,
+    "Id": "62",
+    "SyncToken": "1",
+    "MetaData": {
+      "CreateTime": "2026-05-10T20:15:25-07:00",
+      "LastUpdatedTime": "2026-05-10T20:18:47-07:00"
+    },
+    "GivenName": "MCP",
+    "FamilyName": "Check",
+    "FullyQualifiedName": "MCP Check Customer 20260510",
+    "CompanyName": "MCP Check Co.",
+    "DisplayName": "MCP Check Customer 20260510",
+    "PrintOnCheckName": "MCP Check Co.",
+    "Active": true,
+    "PrimaryPhone": { "FreeFormNumber": "(555) 010-9999" },
+    "PrimaryEmailAddr": { "Address": "mcp-check@example.com" },
+    "DefaultTaxCodeRef": { "value": "2" }
+  },
+  "time": "2026-05-10T20:18:46.518-07:00"
+}

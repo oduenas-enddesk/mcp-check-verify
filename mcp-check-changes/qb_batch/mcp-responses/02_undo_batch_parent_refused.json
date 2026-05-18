@@ -1,0 +1,7 @@
+{
+  "change_id": "d731e459-77c4-4f26-9392-2b006411be8b",
+  "kind": "batch",
+  "status": "manual_required",
+  "strategy": "manual",
+  "details": "Batch contained 2 item(s). qb_undo refuses to mass-reverse a batch automatically (per-item failures would leave the books partially reverted). Inspect the original qb_batch response's __items array and call qb_undo for each per-item change_id in REVERSE order. Mutating items are: 2 responses."
+}

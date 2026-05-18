@@ -1,0 +1,16 @@
+{
+  "TaxCode": "MCP-Changes Tax 20260516",
+  "TaxCodeId": "9",
+  "TaxRateDetails": [
+    {
+      "TaxRateName": "MCP State 9.0 (20260516)",
+      "TaxRateId": "9",
+      "RateValue": 9,
+      "TaxAgencyId": "1",
+      "TaxApplicableOn": "Sales"
+    }
+  ],
+  "__change_id": "7854426c-cf02-4985-bac6-3f31ae696ca2",
+  "__undo_hint": "Call qb_undo with change_id=\"7854426c-cf02-4985-bac6-3f31ae696ca2\" (and confirm=true) to reverse this change.",
+  "__undo_warning": "TaxService changes cannot be reversed via this MCP. qb_undo will return the snapshot and a manual remediation checklist."
+}

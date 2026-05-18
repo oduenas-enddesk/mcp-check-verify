@@ -1,0 +1,35 @@
+{
+  "TaxCode": {
+    "Name": "MCP Check Tax 20260511",
+    "Description": "MCP Check Tax 20260511",
+    "Active": true,
+    "Hidden": false,
+    "Taxable": true,
+    "TaxGroup": true,
+    "SalesTaxRateList": {
+      "TaxRateDetail": [
+        {
+          "TaxRateRef": {
+            "value": "8",
+            "name": "MCP State 7.25 (20260511)"
+          },
+          "TaxTypeApplicable": "TaxOnAmount",
+          "TaxOrder": 0
+        }
+      ]
+    },
+    "PurchaseTaxRateList": {
+      "TaxRateDetail": []
+    },
+    "TaxCodeConfigType": "USER_DEFINED",
+    "domain": "QBO",
+    "sparse": false,
+    "Id": "8",
+    "SyncToken": "0",
+    "MetaData": {
+      "CreateTime": "2026-05-11T16:56:32-07:00",
+      "LastUpdatedTime": "2026-05-11T16:56:32-07:00"
+    }
+  },
+  "time": "2026-05-11T16:56:48.527-07:00"
+}

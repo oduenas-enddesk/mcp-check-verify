@@ -1,0 +1,13 @@
+{
+  "TaxCode": "MCP Check Tax 20260511",
+  "TaxCodeId": "8",
+  "TaxRateDetails": [
+    {
+      "TaxRateName": "MCP State 7.25 (20260511)",
+      "TaxRateId": "8",
+      "RateValue": 7.25,
+      "TaxAgencyId": "1",
+      "TaxApplicableOn": "Sales"
+    }
+  ]
+}

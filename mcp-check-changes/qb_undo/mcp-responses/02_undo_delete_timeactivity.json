@@ -1,0 +1,36 @@
+{
+  "change_id": "f256b39c-7e6e-49e4-92e8-5763c61e74ed",
+  "undo_change_id": "381af086-269f-476d-bd31-197db723b667",
+  "tool": "qb_delete",
+  "kind": "delete",
+  "entity": "TimeActivity",
+  "entity_id": "1073741827",
+  "status": "undone",
+  "strategy": "recreate",
+  "details": "Recreated TimeActivity. NOTE: QBO does not expose a true \"restore\" API, so the new record has a fresh Id (1073741828) — the old Id (1073741827) is permanently gone. Any other records that linked to the old Id (e.g. payments → bill) are now orphaned and must be relinked manually.",
+  "result": {
+    "TimeActivity": {
+      "TxnDate": "2026-05-16",
+      "NameOf": "Employee",
+      "EmployeeRef": { "value": "55", "name": "Emily Platt" },
+      "ItemRef": { "value": "2", "name": "Hours" },
+      "BillableStatus": "NotBillable",
+      "Taxable": false,
+      "HourlyRate": 0,
+      "CostRate": 0,
+      "Hours": 2,
+      "Minutes": 30,
+      "Seconds": 0,
+      "Description": "Created by qb_create on 2026-05-16 — mcp-check-changes delete+undo round-trip.",
+      "domain": "QBO",
+      "sparse": false,
+      "Id": "1073741828",
+      "SyncToken": "0",
+      "MetaData": {
+        "CreateTime": "2026-05-16T09:45:07-07:00",
+        "LastUpdatedTime": "2026-05-16T09:45:07-07:00"
+      }
+    },
+    "time": "2026-05-16T09:45:08.076-07:00"
+  }
+}

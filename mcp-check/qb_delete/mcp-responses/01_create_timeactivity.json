@@ -1,0 +1,25 @@
+{
+  "TimeActivity": {
+    "TxnDate": "2026-05-10",
+    "NameOf": "Employee",
+    "EmployeeRef": { "value": "55", "name": "Emily Platt" },
+    "ItemRef":     { "value": "2",  "name": "Hours" },
+    "BillableStatus": "NotBillable",
+    "Taxable": false,
+    "HourlyRate": 0,
+    "CostRate": 0,
+    "Hours": 1,
+    "Minutes": 0,
+    "Seconds": 0,
+    "Description": "Created by qb_create on 2026-05-10 - to be deleted by qb_delete test.",
+    "domain": "QBO",
+    "sparse": false,
+    "Id": "1073741826",
+    "SyncToken": "0",
+    "MetaData": {
+      "CreateTime": "2026-05-10T20:24:27-07:00",
+      "LastUpdatedTime": "2026-05-10T20:24:27-07:00"
+    }
+  },
+  "time": "2026-05-10T20:24:27.660-07:00"
+}

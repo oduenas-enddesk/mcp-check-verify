@@ -1,0 +1,11 @@
+{
+  "change_id": "7854426c-cf02-4985-bac6-3f31ae696ca2",
+  "undo_change_id": null,
+  "tool": "qb_set_tax_rate",
+  "kind": "taxservice",
+  "entity": "TaxCode",
+  "status": "manual_required",
+  "strategy": "manual",
+  "details": "qb_set_tax_rate cannot be reversed via this MCP — neither TaxRate nor TaxCode is in DELETE_ENTITIES / UPDATE_ENTITIES. Pre-image: null. Manual remediation: in QBO, go to Taxes → Sales tax → Edit the TaxCode \"MCP-Changes Tax 20260516\", mark the newly-added TaxRate(s) inactive, and adjust the TaxCode rate-bag.",
+  "result": null
+}

@@ -1,0 +1,66 @@
+{
+  "CDCResponse": [
+    {
+      "QueryResponse": [
+        {
+          "TimeActivity": [
+            {
+              "domain": "QBO",
+              "status": "Deleted",
+              "Id": "1073741826",
+              "MetaData": { "LastUpdatedTime": "2026-05-10T20:24:44-07:00" }
+            }
+          ],
+          "maxResults": 1,
+          "totalCount": 1
+        },
+        {},
+        {},
+        {
+          "Customer": [
+            {
+              "Taxable": true,
+              "BillAddr": {
+                "Id": "113",
+                "Line1": "1 Verification Way",
+                "City": "Mountain View",
+                "CountrySubDivisionCode": "CA",
+                "PostalCode": "94043"
+              },
+              "Notes": "UPDATED via qb_update on 2026-05-10 — sparse update test.",
+              "Job": false,
+              "BillWithParent": false,
+              "Balance": 0,
+              "BalanceWithJobs": 0,
+              "CurrencyRef": { "value": "USD", "name": "United States Dollar" },
+              "PreferredDeliveryMethod": "Print",
+              "IsProject": false,
+              "ClientEntityId": "0",
+              "domain": "QBO",
+              "sparse": false,
+              "Id": "62",
+              "SyncToken": "1",
+              "MetaData": {
+                "CreateTime": "2026-05-10T20:15:25-07:00",
+                "LastUpdatedTime": "2026-05-10T20:18:47-07:00"
+              },
+              "GivenName": "MCP",
+              "FamilyName": "Check",
+              "FullyQualifiedName": "MCP Check Customer 20260510",
+              "CompanyName": "MCP Check Co.",
+              "DisplayName": "MCP Check Customer 20260510",
+              "PrintOnCheckName": "MCP Check Co.",
+              "Active": true,
+              "V4IDPseudonym": "002098c9868c747b58436fb847881480cf29f4",
+              "PrimaryPhone": { "FreeFormNumber": "(555) 010-9999" },
+              "PrimaryEmailAddr": { "Address": "mcp-check@example.com" }
+            }
+          ],
+          "startPosition": 1,
+          "maxResults": 1
+        }
+      ]
+    }
+  ],
+  "time": "2026-05-10T20:59:34.456-07:00"
+}

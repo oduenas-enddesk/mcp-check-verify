@@ -1,0 +1,48 @@
+{
+  "BatchItemResponse": [
+    {
+      "Vendor": {
+        "Balance": 0,
+        "BillRate": 0,
+        "Vendor1099": false,
+        "CurrencyRef": { "value": "USD", "name": "United States Dollar" },
+        "CostRate": 0,
+        "domain": "QBO",
+        "sparse": false,
+        "Id": "64",
+        "SyncToken": "0",
+        "MetaData": {
+          "CreateTime": "2026-05-16T09:46:54-07:00",
+          "LastUpdatedTime": "2026-05-16T09:46:54-07:00"
+        },
+        "CompanyName": "MCP-Changes Vendor Co.",
+        "DisplayName": "MCP-Changes Vendor 20260516",
+        "PrintOnCheckName": "MCP-Changes Vendor Co.",
+        "Active": true,
+        "V4IDPseudonym": "002098eea74c6463e94b99945df222f88cd800",
+        "PrimaryEmailAddr": { "Address": "mcp-changes-vendor@example.com" }
+      },
+      "bId": "bid1"
+    },
+    {
+      "QueryResponse": {},
+      "bId": "bid2"
+    }
+  ],
+  "time": "2026-05-16T09:46:53.866-07:00",
+  "__change_id": "d731e459-77c4-4f26-9392-2b006411be8b",
+  "__items": [
+    {
+      "bId": "bid1",
+      "kind": "create",
+      "entity": "Vendor",
+      "entity_route": "vendor",
+      "change_id": "17074097-1fe9-4edc-84b1-fb1e291c150b"
+    },
+    {
+      "bId": "bid2",
+      "kind": "query"
+    }
+  ],
+  "__undo_hint": "Call qb_undo with change_id=\"d731e459-77c4-4f26-9392-2b006411be8b\" (confirm=true) to reverse all mutating items in reverse order, or pass the per-item change_id from __items to undo just one."
+}
